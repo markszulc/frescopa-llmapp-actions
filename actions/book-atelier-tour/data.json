@@ -1,0 +1,651 @@
+[
+  {
+    "id": "showroom-cafes-1",
+    "name": "Fréscopa SoHo",
+    "description": "Our largest room: a full taste bar, the complete showroom, and a dedicated workshop table upstairs. The best place to spend an unhurried afternoon in the Fréscopa world.",
+    "features": [
+      "Café",
+      "Showroom",
+      "Workshops"
+    ],
+    "price": null,
+    "image_url": "https://www.frescopacoffee.com/media_1ae7b300835f4da72460fc57fdcfd83341890a158.jpg?width=750&format=jpg&optimize=medium",
+    "source_url": "https://www.frescopacoffee.com/cafe#the-fréscopa-flagship",
+    "cafe_id": "the-fréscopa-flagship",
+    "latitude": 40.7245739,
+    "longitude": -73.999429,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=112%20Greene%20Street%2C%20SoHo%2C%20Manhattan%2C%20New%20York",
+    "coordinate_precision": "address",
+    "coordinate_location": "112 Greene Street, SoHo, Manhattan, New York, 10012, United States",
+    "location": "New York, NY",
+    "address": "112 Greene Street, New York, NY",
+    "opening_hours": "Mon–Sun · 7am–8pm",
+    "booking_option_label": "Fréscopa SoHo, Flagship — New York NY",
+    "cafe_type": "Flagship",
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-2",
+    "name": "Fréscopa Williamsburg",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-williamsburg",
+    "cafe_id": "fréscopa-williamsburg",
+    "latitude": 40.7176774,
+    "longitude": -73.9593313,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=134%20N%206th%20St%2C%20Brooklyn%2C%20NY",
+    "coordinate_precision": "address",
+    "coordinate_location": "134 North 6th Street, Williamsburg, Brooklyn, New York, 11249, United States",
+    "location": "Brooklyn, NY",
+    "address": "134 N 6th St, Brooklyn, NY",
+    "opening_hours": "Mon–Sun · 7am–8pm",
+    "booking_option_label": "Fréscopa Williamsburg — Brooklyn NY",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-3",
+    "name": "Fréscopa Seaport",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-seaport",
+    "cafe_id": "fréscopa-seaport",
+    "latitude": 42.350047,
+    "longitude": -71.045497,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=48%20Harbor%20Way%2C%20Boston%2C%20MA",
+    "coordinate_precision": "address",
+    "coordinate_location": "Harbor Way, Seaport, Boston, Massachusetts, 02210, United States (street, no house-number match)",
+    "location": "Boston, MA",
+    "address": "48 Harbor Way, Boston, MA",
+    "opening_hours": "Mon–Sun · 7am–7pm",
+    "booking_option_label": "Fréscopa Seaport — Boston MA",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-4",
+    "name": "Fréscopa Georgetown",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-georgetown",
+    "cafe_id": "fréscopa-georgetown",
+    "latitude": 38.9049318,
+    "longitude": -77.0604629,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=3040%20M%20St%20NW%2C%20Washington%2C%20DC",
+    "coordinate_precision": "address",
+    "coordinate_location": "3040 M Street Northwest, Georgetown, Washington, District of Columbia, United States",
+    "location": "Washington, DC",
+    "address": "3040 M St NW, Washington, DC",
+    "opening_hours": "Mon–Sun · 7am–7pm",
+    "booking_option_label": "Fréscopa Georgetown — Washington DC",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-5",
+    "name": "Fréscopa Ponce City Market",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom",
+      "Workshops"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-ponce-city-market",
+    "cafe_id": "fréscopa-ponce-city-market",
+    "latitude": 33.7723214,
+    "longitude": -84.3653476,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=675%20Ponce%20De%20Leon%20Ave%20NE%2C%20Atlanta%2C%20GA",
+    "coordinate_precision": "address",
+    "coordinate_location": "675 Ponce de Leon Avenue Northeast, Atlanta, Georgia, 30308, United States",
+    "location": "Atlanta, GA",
+    "address": "675 Ponce De Leon Ave NE, Atlanta, GA",
+    "opening_hours": "Mon–Sun · 7am–8pm",
+    "booking_option_label": "Fréscopa Ponce City Market — Atlanta GA",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-6",
+    "name": "Fréscopa West Loop",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom",
+      "Workshops"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-west-loop",
+    "cafe_id": "fréscopa-west-loop",
+    "latitude": 41.8864169,
+    "longitude": -87.6502131,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=905%20W%20Fulton%20Market%2C%20Chicago%2C%20IL",
+    "coordinate_precision": "address",
+    "coordinate_location": "905 West Fulton Market, West Loop, Chicago, Illinois, 60607, United States",
+    "location": "Chicago, IL",
+    "address": "905 W Fulton Market, Chicago, IL",
+    "opening_hours": "Mon–Sun · 7am–7pm",
+    "booking_option_label": "Fréscopa West Loop — Chicago IL",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-7",
+    "name": "Fréscopa RiNo",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-rino",
+    "cafe_id": "fréscopa-rino",
+    "latitude": 39.7589959,
+    "longitude": -104.9852651,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=2601%20Larimer%20St%2C%20Denver%2C%20CO",
+    "coordinate_precision": "address",
+    "coordinate_location": "2601 Larimer Street, RiNo, Denver, Colorado, 80205, United States",
+    "location": "Denver, CO",
+    "address": "2601 Larimer St, Denver, CO",
+    "opening_hours": "Mon–Sun · 7am–7pm",
+    "booking_option_label": "Fréscopa RiNo — Denver CO",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-8",
+    "name": "Fréscopa The Domain",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-the-domain",
+    "cafe_id": "fréscopa-the-domain",
+    "latitude": 30.402752,
+    "longitude": -97.720658,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=11700%20Domain%20Blvd%2C%20Austin%2C%20TX",
+    "coordinate_precision": "address",
+    "coordinate_location": "11700 Domain Boulevard, The Domain, Austin, Texas, 78758, United States",
+    "location": "Austin, TX",
+    "address": "11700 Domain Blvd, Austin, TX",
+    "opening_hours": "Mon–Sun · 7am–8pm",
+    "booking_option_label": "Fréscopa The Domain — Austin TX",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-9",
+    "name": "Fréscopa Deep Ellum",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-deep-ellum",
+    "cafe_id": "fréscopa-deep-ellum",
+    "latitude": 32.7839113,
+    "longitude": -96.7823991,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=2822%20Main%20St%2C%20Dallas%2C%20TX",
+    "coordinate_precision": "address",
+    "coordinate_location": "2822 Main Street, Deep Ellum, Dallas, Texas, 75226, United States",
+    "location": "Dallas, TX",
+    "address": "2822 Main St, Dallas, TX",
+    "opening_hours": "Mon–Sun · 7am–7pm",
+    "booking_option_label": "Fréscopa Deep Ellum — Dallas TX",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-10",
+    "name": "Fréscopa Wynwood",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom",
+      "Workshops"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-wynwood",
+    "cafe_id": "fréscopa-wynwood",
+    "latitude": 25.8024439,
+    "longitude": -80.2019919,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=2750%20NW%203rd%20Ave%2C%20Miami%2C%20FL",
+    "coordinate_precision": "address",
+    "coordinate_location": "2750 Northwest 3rd Avenue, Wynwood, Miami, Florida, 33127, United States",
+    "location": "Miami, FL",
+    "address": "2750 NW 3rd Ave, Miami, FL",
+    "opening_hours": "Mon–Sun · 7am–9pm",
+    "booking_option_label": "Fréscopa Wynwood — Miami FL",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-11",
+    "name": "Fréscopa Ferry Building",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-ferry-building",
+    "cafe_id": "fréscopa-ferry-building",
+    "latitude": 37.7955487,
+    "longitude": -122.3934746,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=1%20Ferry%20Building%2C%20San%20Francisco%2C%20CA",
+    "coordinate_precision": "address",
+    "coordinate_location": "San Francisco Ferry Building, 1 The Embarcadero, San Francisco, California, 94111, United States",
+    "location": "San Francisco, CA",
+    "address": "1 Ferry Building, San Francisco, CA",
+    "opening_hours": "Mon–Sun · 7am–7pm",
+    "booking_option_label": "Fréscopa Ferry Building — San Francisco CA",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-12",
+    "name": "Fréscopa Ballard",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-ballard",
+    "cafe_id": "fréscopa-ballard",
+    "latitude": 47.6675124,
+    "longitude": -122.3849363,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=5405%20Ballard%20Ave%20NW%2C%20Seattle%2C%20WA",
+    "coordinate_precision": "address",
+    "coordinate_location": "5405 Ballard Avenue Northwest, Ballard, Seattle, Washington, 98107, United States",
+    "location": "Seattle, WA",
+    "address": "5405 Ballard Ave NW, Seattle, WA",
+    "opening_hours": "Mon–Sun · 7am–7pm",
+    "booking_option_label": "Fréscopa Ballard — Seattle WA",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-13",
+    "name": "Fréscopa Arts District",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom",
+      "Workshops"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-arts-district",
+    "cafe_id": "fréscopa-arts-district",
+    "latitude": 34.0455982,
+    "longitude": -118.2368397,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=720%20East%203rd%20Street%2C%20Arts%20District%2C%20Los%20Angeles",
+    "coordinate_precision": "address",
+    "coordinate_location": "720 East 3rd Street, Downtown Los Angeles, California, 90013, United States",
+    "location": "Los Angeles, CA",
+    "address": "720 E 3rd St, Los Angeles, CA",
+    "opening_hours": "Mon–Sun · 7am–8pm",
+    "booking_option_label": "Fréscopa Arts District — Los Angeles CA",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  },
+  {
+    "id": "showroom-cafes-14",
+    "name": "Fréscopa Little Italy",
+    "description": null,
+    "features": [
+      "Café",
+      "Showroom"
+    ],
+    "price": null,
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/cafe#fréscopa-little-italy",
+    "cafe_id": "fréscopa-little-italy",
+    "latitude": 32.7227877,
+    "longitude": -117.1685126,
+    "coordinate_source_url": "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=1660%20India%20St%2C%20San%20Diego%2C%20CA",
+    "coordinate_precision": "address",
+    "coordinate_location": "1660 India Street, Little Italy, San Diego, California, 92101, United States",
+    "location": "San Diego, CA",
+    "address": "1660 India St, San Diego, CA",
+    "opening_hours": "Mon–Sun · 7am–7pm",
+    "booking_option_label": "Fréscopa Little Italy — San Diego CA",
+    "cafe_type": null,
+    "tour_duration": "45 minutes",
+    "tour_price": "Free",
+    "tour_times": [
+      "9:00 AM",
+      "10:30 AM",
+      "12:00 PM",
+      "1:30 PM",
+      "3:00 PM",
+      "4:30 PM"
+    ],
+    "guest_options": [
+      "Just me",
+      "2 guests",
+      "3 guests",
+      "4 guests",
+      "5+ guests"
+    ],
+    "tour_focus_options": [
+      "The Atelier line",
+      "Espresso & milk",
+      "Cold brew & tea",
+      "Bean subscriptions"
+    ]
+  }
+]
