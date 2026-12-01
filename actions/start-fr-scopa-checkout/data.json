@@ -1,0 +1,87 @@
+[
+  {
+    "id": "coffees-1",
+    "name": "Morning Blend",
+    "description": null,
+    "features": [],
+    "price": "$10",
+    "image_url": "https://delivery-p137825-e1511252.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5b5a4924-19ea-49f8-8319-3206652442e6/as/COF-MB.webp?quality=80&width=400&height=450",
+    "source_url": "https://www.frescopacoffee.com/products/morning-blend/cof-mb",
+    "coffee_id": "cof-mb",
+    "variants": []
+  },
+  {
+    "id": "coffees-2",
+    "name": "Ethiopian",
+    "description": "Traceable to a single farm in Yirgacheffe. A tribute to the art of careful growing.",
+    "features": [
+      "Ground",
+      "Whole bean",
+      "Raw bean",
+      "Pods"
+    ],
+    "price": "from $10",
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/coffee-pdp",
+    "coffee_id": "ethiopian",
+    "variants": []
+  },
+  {
+    "id": "coffees-3",
+    "name": "Colombian",
+    "description": "Sun-dried on raised beds in Huila. Rich, round, and endlessly drinkable.",
+    "features": [
+      "Ground",
+      "Whole bean",
+      "Raw bean",
+      "Pods"
+    ],
+    "price": "from $10",
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/coffee-pdp",
+    "coffee_id": "colombian",
+    "variants": []
+  },
+  {
+    "id": "coffees-4",
+    "name": "Guatemalan",
+    "description": "Highland-grown with remarkable depth. Best enjoyed as a slow morning cup.",
+    "features": [
+      "Ground",
+      "Whole bean",
+      "Raw bean",
+      "Pods"
+    ],
+    "price": "from $10",
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/coffee-pdp",
+    "coffee_id": "guatemalan",
+    "variants": []
+  },
+  {
+    "id": "coffees-5",
+    "name": "Instant Blend",
+    "description": "Premium instant that doesn't taste like it.",
+    "features": [
+      "Regular"
+    ],
+    "price": "from $13",
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/coffee-pdp",
+    "coffee_id": "instant-blend",
+    "variants": []
+  },
+  {
+    "id": "coffees-6",
+    "name": "Instant Blend — Decaf",
+    "description": "All the warmth, none of the buzz. Freeze-dried, naturally decaffeinated.",
+    "features": [
+      "Decaf"
+    ],
+    "price": "from $13",
+    "image_url": null,
+    "source_url": "https://www.frescopacoffee.com/coffee-pdp",
+    "coffee_id": "instant-blend--decaf",
+    "variants": []
+  }
+]
