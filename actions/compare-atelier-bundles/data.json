@@ -1,0 +1,88 @@
+[
+  {
+    "id": "atelier-bundles-1",
+    "name": "The Atelier",
+    "description": "The machine, delivered and set up in your kitchen. Everything it needs to start learning you.",
+    "features": [
+      "The machine, delivered and set up in your kitchen",
+      "Everything it needs to start learning you"
+    ],
+    "price": "$2,199",
+    "image_url": "https://www.frescopacoffee.com/machines/media_1a775c161149ea61e50ce787b6c0adb646148c6ca.jpg?width=1200&format=pjpg&optimize=medium",
+    "source_url": "https://www.frescopacoffee.com/machines/atelier",
+    "compare_at_price": null,
+    "savings": null,
+    "badge": null,
+    "inclusions": [
+      "The Atelier machine",
+      "Starter bag of house beans, 250 g",
+      "Reusable pod and scoop",
+      "Water filter cartridge",
+      "Quick-start card",
+      "Power cable"
+    ],
+    "category": "Bean-to-cup machine",
+    "parent_product": "The Atelier",
+    "delivery": "Free, 3–5 days",
+    "setup": "Included at delivery",
+    "trial": "30 nights, free returns",
+    "warranty": "2 years parts and labour",
+    "monthly_financing": "or $184/mo for 12 months"
+  },
+  {
+    "id": "atelier-bundles-2",
+    "name": "The Atelier + a year of beans",
+    "description": "The machine, plus house beans delivered as you need them for a year. It reorders; you never run dry.",
+    "features": [
+      "The machine",
+      "House beans delivered as you need them for a year",
+      "It reorders; you never run dry"
+    ],
+    "price": "$2,799",
+    "image_url": "https://www.frescopacoffee.com/machines/media_1a775c161149ea61e50ce787b6c0adb646148c6ca.jpg?width=1200&format=pjpg&optimize=medium",
+    "source_url": "https://www.frescopacoffee.com/machines/atelier",
+    "compare_at_price": "$2,899",
+    "savings": null,
+    "badge": "Most loved",
+    "inclusions": [
+      "The Atelier machine",
+      "House beans delivered as you need them for a year"
+    ],
+    "category": "Bean-to-cup machine",
+    "parent_product": "The Atelier",
+    "delivery": "Free, 3–5 days",
+    "setup": "Included at delivery",
+    "trial": "30 nights, free returns",
+    "warranty": "2 years parts and labour",
+    "monthly_financing": null
+  },
+  {
+    "id": "atelier-bundles-3",
+    "name": "The Atelier + Barista Kit",
+    "description": "Adds the milk jug, tamper, and two ceramic cups — for the mornings you want to do it by hand.",
+    "features": [
+      "Milk jug",
+      "Tamper",
+      "Two ceramic cups"
+    ],
+    "price": "$2,399",
+    "image_url": "https://www.frescopacoffee.com/machines/media_1a775c161149ea61e50ce787b6c0adb646148c6ca.jpg?width=1200&format=pjpg&optimize=medium",
+    "source_url": "https://www.frescopacoffee.com/machines/atelier",
+    "compare_at_price": null,
+    "savings": "save $110",
+    "badge": null,
+    "inclusions": [
+      "The Atelier machine",
+      "Milk jug",
+      "Tamper",
+      "Two ceramic cups"
+    ],
+    "category": "Bean-to-cup machine",
+    "parent_product": "The Atelier",
+    "delivery": "Free, 3–5 days",
+    "setup": "Included at delivery",
+    "trial": "30 nights, free returns",
+    "warranty": "2 years parts and labour",
+    "monthly_financing": null
+  }
+]
